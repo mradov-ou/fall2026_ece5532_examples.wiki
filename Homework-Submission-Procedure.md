@@ -1,5 +1,5 @@
 Throughout the semester, Classroom50 will be used to manage homework submissions.
-A video walkthrough of the process can be found here: COMING SOON
+A video walkthrough of the process can be found here: [Youtube Link](https://youtu.be/-wleXhRMmaI)
 
 - [Joining the GitHub Organization](#joining-the-github-organization)
 - [Viewing Assignments in Classroom50](#viewing-assignments-in-classroom50)
@@ -59,7 +59,7 @@ More on this in a later section.
 ## Submitting Assignments
 
 Before making an official submission for an assignment, follow this checklist.
-This process is demonstrated in the walkthrough video (COMING SOON)
+This process is demonstrated in the walkthrough video [Youtube Link](https://youtu.be/-wleXhRMmaI)
 
 - [Implement Code Changes](#implement-code-changes)
 - [Commit and Push Code Changes](#commit-and-push-code-changes)
